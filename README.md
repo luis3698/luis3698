@@ -53,9 +53,9 @@ Plano del salón, comandero PWA, pantallas de cocina, caja y arqueo, inventario 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/luis3698/gym-lite">GymManager Lite</a></h3>
-      <p>Gestión de gimnasios con acceso por reconocimiento facial, control de stock, licencias e instalador para Windows.</p>
-      <p><b>Python · Flask · SQLite · Firebase</b></p>
+      <h3><a href="https://github.com/luis3698/gym-web">GymManager Pro</a></h3>
+      <p>Gestión integral de gimnasios: acceso por reconocimiento facial en el navegador, mensualidades, venta de productos y portal del cliente con rachas de asistencia.</p>
+      <p><b>React · Vite · Tailwind · Node.js · Express · Prisma</b></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/luis3698/Control-remoto">Control remoto</a></h3>
@@ -73,8 +73,8 @@ Plano del salón, comandero PWA, pantallas de cocina, caja y arqueo, inventario 
 
 | Capa | Tecnologías | Dónde se ve |
 |---|---|---|
-| **Interfaz** | Vue 3, Nuxt 4, Pinia, Tailwind, PWA, HTML, CSS, JavaScript, TypeScript | [AprendePixel](https://github.com/luis3698/aprendepixel), [Publica Recetas](https://github.com/luis3698/publica-recetas) |
-| **API** | Node.js, Express, Flask, JWT, WebSocket | [SIGR](https://github.com/luis3698/comanda), [GymManager Lite](https://github.com/luis3698/gym-lite) |
+| **Interfaz** | Vue 3, Nuxt 4, React, Pinia, Tailwind, PWA, HTML, CSS, JavaScript, TypeScript | [AprendePixel](https://github.com/luis3698/aprendepixel), [Publica Recetas](https://github.com/luis3698/publica-recetas) |
+| **API** | Node.js, Express, Prisma, Flask, JWT, WebSocket | [SIGR](https://github.com/luis3698/comanda), [GymManager Pro](https://github.com/luis3698/gym-web) |
 | **Datos** | MySQL, SQLite, SQL Server, MongoDB, Firebase | [SIGR](https://github.com/luis3698/comanda), [Golden Cat](https://github.com/luis3698/Golden_Cat_) |
 | **Escritorio y móvil** | Python, PySide6, Kotlin, Android | [Darchenco](https://github.com/luis3698/Darchenco), [Control remoto](https://github.com/luis3698/Control-remoto) |
 | **IA local** | Ollama, Whisper, SpeechBrain | [Darchenco](https://github.com/luis3698/Darchenco), [Voz a texto](https://github.com/luis3698/voz-a-texto) |
