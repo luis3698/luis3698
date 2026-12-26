@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 350" width="1000" height="350" role="img" aria-labelledby="t d">
+<title id="t">Luis Gerardo Mancilla, Ingeniero de Sistemas y desarrollador full-stack</title>
+<desc id="d">Capas con las que trabaja: interfaz, API, datos, dispositivo e IA local.</desc>
+<style>
+text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.n{font-size:50px;font-weight:700;fill:#15202b;letter-spacing:-1.2px}
+.r{font-size:21px;font-weight:600;fill:#0b7a4b}
+.s{font-size:17px;fill:#55606c}
+.k{font:600 12px ui-monospace,"Cascadia Code",Consolas,monospace;fill:#a65300;letter-spacing:.6px}
+.v{font-size:15px;fill:#15202b}
+.d{animation:b 7s cubic-bezier(.6,0,.4,1) infinite}
+@keyframes b{0%{transform:translateY(0);opacity:0}8%{opacity:1}80%{opacity:1}90%,100%{transform:translateY(224px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.d{animation:none}}
+</style>
+<rect x=".5" y=".5" width="999" height="349" rx="10" fill="#ffffff" stroke="#d3d9e0"/>
+<text x="40" y="112" class="n">Luis Gerardo</text><text x="40" y="168" class="n">Mancilla</text>
+<text x="41" y="212" class="r">Ingeniero de Sistemas · Full-Stack</text>
+<text x="41" y="252" class="s">Construyo el producto completo: de la</text>
+<text x="41" y="277" class="s">pantalla a la base de datos y al instalador.</text>
+<rect x="500" y="44" width="460" height="44" rx="6" fill="#f5f7f9" stroke="#d3d9e0"/><rect x="500" y="44" width="4" height="44" rx="2" fill="#0b7a4b"/><text x="520" y="71" class="k">INTERFAZ</text><text x="636" y="71" class="v">Vue 3 · Nuxt 4 · PWA · Tailwind</text><path d="M730 88v12" stroke="#d3d9e0" stroke-width="2"/><rect x="500" y="100" width="460" height="44" rx="6" fill="#f5f7f9" stroke="#d3d9e0"/><rect x="500" y="100" width="4" height="44" rx="2" fill="#0b7a4b"/><text x="520" y="127" class="k">API</text><text x="636" y="127" class="v">Node.js · Express · Flask · WebSocket</text><path d="M730 144v12" stroke="#d3d9e0" stroke-width="2"/><rect x="500" y="156" width="460" height="44" rx="6" fill="#f5f7f9" stroke="#d3d9e0"/><rect x="500" y="156" width="4" height="44" rx="2" fill="#0b7a4b"/><text x="520" y="183" class="k">DATOS</text><text x="636" y="183" class="v">MySQL · SQLite · MongoDB · Firebase</text><path d="M730 200v12" stroke="#d3d9e0" stroke-width="2"/><rect x="500" y="212" width="460" height="44" rx="6" fill="#f5f7f9" stroke="#d3d9e0"/><rect x="500" y="212" width="4" height="44" rx="2" fill="#0b7a4b"/><text x="520" y="239" class="k">DISPOSITIVO</text><text x="636" y="239" class="v">Android con Kotlin · Windows con Python</text><path d="M730 256v12" stroke="#d3d9e0" stroke-width="2"/><rect x="500" y="268" width="460" height="44" rx="6" fill="#f5f7f9" stroke="#d3d9e0"/><rect x="500" y="268" width="4" height="44" rx="2" fill="#0b7a4b"/><text x="520" y="295" class="k">IA LOCAL</text><text x="636" y="295" class="v">Ollama · Whisper · SpeechBrain</text>
+<circle class="d" cx="944" cy="66" r="5" fill="#a65300"/>
+</svg>
