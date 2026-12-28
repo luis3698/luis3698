@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://luis3698.github.io/responsive-personal-portfolio/"><b>Portafolio</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/luis-mancilla-750327374/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/luis-gerardo-mancilla-gamboa-750327374/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="mailto:luisgerardomancilla3698@gmail.com"><b>luisgerardomancilla3698@gmail.com</b></a> &nbsp;·&nbsp;
   San Gil, Santander, Colombia
 </p>
